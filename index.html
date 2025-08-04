@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Acceso Masculino</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <div class="background"></div>
+  <div class="overlay"></div>
+
+  <header>
+    <h1 class="logo">Plataforma de Hernan</h1>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Soporte</a>
+    </nav>
+  </header>
+
+  <div class="login-container">
+
+    <!-- Login -->
+    <div class="login-box" id="login-form">
+      <h2>Bienvenido</h2>
+      <p>Accede a tu cuenta para continuar.</p>
+
+      <div class="input-group">
+        <label for="login-correo">Correo electrónico</label>
+        <input type="email" id="login-correo" placeholder="ejemplo@correo.com">
+        <i class="fas fa-envelope"></i>
+      </div>
+
+      <div class="input-group">
+        <label for="login-clave">Contraseña</label>
+        <input type="password" id="login-clave" placeholder="••••••••">
+        <i class="fas fa-lock"></i>
+      </div>
+
+      <div class="options">
+        <label><input type="checkbox"> Recordarme</label>
+        <a href="#">¿Olvidaste tu clave?</a>
+      </div>
+
+      <button class="login-btn" id="btn-login">Entrar</button>
+
+      <div class="register">
+        ¿No tienes cuenta? <a href="#" id="enlace-registro">Regístrate</a>
+      </div>
+    </div>
+
+    <!-- Registro -->
+    <div class="login-box" id="registro-form" style="display: none;">
+      <h2>Crear Cuenta</h2>
+
+      <div class="input-group">
+        <label for="registro-correo">Correo electrónico</label>
+        <input type="email" id="registro-correo" placeholder="ejemplo@correo.com">
+        <i class="fas fa-envelope"></i>
+      </div>
+
+      <div class="input-group">
+        <label for="registro-clave">Contraseña</label>
+        <input type="password" id="registro-clave" placeholder="••••••••">
+        <i class="fas fa-lock"></i>
+      </div>
+
+      <div class="input-group">
+        <label for="registro-confirmacion">Confirmar contraseña</label>
+        <input type="password" id="registro-confirmacion" placeholder="••••••••">
+        <i class="fas fa-lock"></i>
+      </div>
+
+      <button class="login-btn" id="btn-registrar">Registrarse</button>
+
+      <div class="register">
+        ¿Ya tienes cuenta? <a href="#" id="enlace-volver">Volver al login</a>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
